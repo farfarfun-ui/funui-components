@@ -186,14 +186,14 @@ importers:
   .:
     dependencies:
       '@farfarfun-ui/directives':
-        specifier: ^0.1.5
-        version: 0.1.5(vue@3.5.47(typescript@5.9.3))
+        specifier: ^0.1.6
+        version: 0.1.6(vue@3.5.47(typescript@5.9.3))
       '@farfarfun-ui/icon':
-        specifier: ^0.1.5
-        version: 0.1.5(@iconify/vue@5.0.6(vue@3.5.47(typescript@5.9.3)))(element-plus@2.14.9(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+        specifier: ^0.1.6
+        version: 0.1.6(@iconify/vue@5.0.6(vue@3.5.47(typescript@5.9.3)))(element-plus@2.14.9(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
       '@farfarfun-ui/utils':
-        specifier: ^0.1.5
-        version: 0.1.5(vue@3.5.47(typescript@5.9.3))
+        specifier: ^0.1.6
+        version: 0.1.6(vue@3.5.47(typescript@5.9.3))
     devDependencies:
       '@types/node':
         specifier: ^22.0.0
@@ -556,22 +556,22 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@farfarfun-ui/directives@0.1.5':
-    resolution: {integrity: sha512-6hRORqO27ILv1SjS1FoGKrX8z7QoPxXV16GskzrOi7LqhlIKkxlzlxq2+WJm8S5tjQycd2Al7rikcL5fbDguFQ==, tarball: https://farfarfun-cn-hangzhou.devops.aliyuncs.com/packages/api/protocol/npm/funnpm/@farfarfun-ui/directives/-/@farfarfun-ui/directives-0.1.5.tgz}
+  '@farfarfun-ui/directives@0.1.6':
+    resolution: {integrity: sha512-lX7be0NTrAP/U3wIv6LSR8plrtOFf/s1sy7Xu1wxGzj4RXDxkn80Z60bKT/K5K03f92D2R6Bi3xWC2skA0gxEA==, tarball: https://farfarfun-cn-hangzhou.devops.aliyuncs.com/packages/api/protocol/npm/funnpm/@farfarfun-ui/directives/-/@farfarfun-ui/directives-0.1.6.tgz}
     engines: {node: '>=20', pnpm: '>=12'}
     peerDependencies:
       vue: ^3.4.0
 
-  '@farfarfun-ui/icon@0.1.5':
-    resolution: {integrity: sha512-HMmYWmMv7gGNAnXKUMwIDmtOMwyecyAWe2Y5tlxlc4b7RF7uUZvyxoRLpUDnJo0cYY8g/ByNVk0/3+lPbsnJ8w==, tarball: https://farfarfun-cn-hangzhou.devops.aliyuncs.com/packages/api/protocol/npm/funnpm/@farfarfun-ui/icon/-/@farfarfun-ui/icon-0.1.5.tgz}
+  '@farfarfun-ui/icon@0.1.6':
+    resolution: {integrity: sha512-a/u5uZAsx4Jrq456Zc1OyVZ6rNfalxPCejh51A6BXV10AO70580Y2x5h9gtgfZI6FnH3Q+ekOODW7qXEOgpX2A==, tarball: https://farfarfun-cn-hangzhou.devops.aliyuncs.com/packages/api/protocol/npm/funnpm/@farfarfun-ui/icon/-/@farfarfun-ui/icon-0.1.6.tgz}
     engines: {node: '>=20', pnpm: '>=12'}
     peerDependencies:
       '@iconify/vue': ^5.0.0
       element-plus: ^2.0.0
       vue: ^3.4.0
 
-  '@farfarfun-ui/utils@0.1.5':
-    resolution: {integrity: sha512-zYaIz+gggRUPpVggsIjW0nW9tcxSU3agwRF+Vz7qrKoJmW5UFRGif+cXfRM6b0wrUYJEHnkAhu+fDNeKkXbFVA==, tarball: https://farfarfun-cn-hangzhou.devops.aliyuncs.com/packages/api/protocol/npm/funnpm/@farfarfun-ui/utils/-/@farfarfun-ui/utils-0.1.5.tgz}
+  '@farfarfun-ui/utils@0.1.6':
+    resolution: {integrity: sha512-a9CFSYB06KMqFX6tWhRhIQWd4ORgE1dOYI2sVrKVlNr4JfWgI8ozlCdRHdF/0dO7mq9GK1trFtrCZR4DGysyXA==, tarball: https://farfarfun-cn-hangzhou.devops.aliyuncs.com/packages/api/protocol/npm/funnpm/@farfarfun-ui/utils/-/@farfarfun-ui/utils-0.1.6.tgz}
     engines: {node: '>=20', pnpm: '>=12'}
     peerDependencies:
       echarts: '*'
@@ -1893,23 +1893,23 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@farfarfun-ui/directives@0.1.5(vue@3.5.47(typescript@5.9.3))':
+  '@farfarfun-ui/directives@0.1.6(vue@3.5.47(typescript@5.9.3))':
     dependencies:
-      '@farfarfun-ui/utils': 0.1.5(vue@3.5.47(typescript@5.9.3))
+      '@farfarfun-ui/utils': 0.1.6(vue@3.5.47(typescript@5.9.3))
       vue: 3.5.47(typescript@5.9.3)
     transitivePeerDependencies:
       - echarts
 
-  '@farfarfun-ui/icon@0.1.5(@iconify/vue@5.0.6(vue@3.5.47(typescript@5.9.3)))(element-plus@2.14.9(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))':
+  '@farfarfun-ui/icon@0.1.6(@iconify/vue@5.0.6(vue@3.5.47(typescript@5.9.3)))(element-plus@2.14.9(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))':
     dependencies:
-      '@farfarfun-ui/utils': 0.1.5(vue@3.5.47(typescript@5.9.3))
+      '@farfarfun-ui/utils': 0.1.6(vue@3.5.47(typescript@5.9.3))
       '@iconify/vue': 5.0.6(vue@3.5.47(typescript@5.9.3))
       element-plus: 2.14.9(vue@3.5.47(typescript@5.9.3))
       vue: 3.5.47(typescript@5.9.3)
     transitivePeerDependencies:
       - echarts
 
-  '@farfarfun-ui/utils@0.1.5(vue@3.5.47(typescript@5.9.3))':
+  '@farfarfun-ui/utils@0.1.6(vue@3.5.47(typescript@5.9.3))':
     optionalDependencies:
       vue: 3.5.47(typescript@5.9.3)
 

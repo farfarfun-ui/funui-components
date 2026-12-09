@@ -1,6 +1,6 @@
 {
   "name": "@farfarfun-ui/components",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "private": false,
   "type": "module",
   "description": "Reusable Vue 3 UI components (ReSegmented, ReCol, ReText, ReQrcode, ReImageVerify, ReAnimateSelector, ReCropper) for farfarfun-ui",
@@ -78,9 +78,9 @@
     }
   },
   "dependencies": {
-    "@farfarfun-ui/directives": "^0.1.5",
-    "@farfarfun-ui/icon": "^0.1.5",
-    "@farfarfun-ui/utils": "^0.1.5"
+    "@farfarfun-ui/directives": "^0.1.6",
+    "@farfarfun-ui/icon": "^0.1.6",
+    "@farfarfun-ui/utils": "^0.1.6"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
