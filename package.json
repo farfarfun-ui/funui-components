@@ -67,14 +67,20 @@
     "vue-tippy": "^6.0.0"
   },
   "peerDependenciesMeta": {
-    "cropperjs": { "optional": true },
-    "qrcode": { "optional": true },
-    "vue-tippy": { "optional": true }
+    "cropperjs": {
+      "optional": true
+    },
+    "qrcode": {
+      "optional": true
+    },
+    "vue-tippy": {
+      "optional": true
+    }
   },
   "dependencies": {
-    "@farfarfun-ui/directives": "^0.1.4",
-    "@farfarfun-ui/icon": "^0.1.4",
-    "@farfarfun-ui/utils": "^0.1.4"
+    "@farfarfun-ui/directives": "^0.1.5",
+    "@farfarfun-ui/icon": "^0.1.5",
+    "@farfarfun-ui/utils": "^0.1.5"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
