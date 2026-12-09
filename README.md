@@ -25,11 +25,16 @@ import "@farfarfun-ui/components/style.css";
 | --- | --- | --- |
 | **`ReSegmented`** | 分段控制器（带滑块过渡、图标、禁用项与暗色适配） | `v-model`、`options`、`size`、`block`、`disabled`、`resize`、`@change` |
 | **`ReCol`** | 响应式 `ElCol` 简写，同时为 `xs/sm/md/lg/xl` 赋同一列宽 | `value`（默认 `24`）及全部 `ElCol` 透传属性 |
-| **`ReText`** | 单/多行溢出省略文本，仅在文本真实溢出时触发 Tooltip | `lineClamp`、`tippyProps`、`#content` 插槽 |
+| **`ReText`** | 单/多行溢出省略文本（基于 `vue-tippy`），仅在文本真实溢出时触发 Tooltip | `lineClamp`、`tippyProps`、`#content` 插槽 |
+| **`ReEllipsisText`** | 零 `vue-tippy` 依赖的轻量省略文本（纯 `ElTooltip` + `ResizeObserver`） | `text`、`lineClamp`、`showAfter`、`placement` |
 | **`ReQrcode`** | 支持 Canvas/Img 双模式、中心 Logo 圆角合成与过期遮罩的二维码 | `text`、`width`、`tag`、`logo`、`options`、`disabled`、`disabledText`、`@done`、`@click`、`@disabled-click` |
 | **`ReImageVerify`** | 可注入 `fetcher` 的图形验证码组件（解耦后端接口） | `v-model`、`fetcher`、`width`、`height`、`immediate`、`@loaded`、`getImgCode()` |
 | **`ReAnimateSelector`** | `animate.css` 动效选择器（内置 100+ 动效搜索与悬浮预览） | `v-model`、`placeholder`、`noDataText`（另导出 `animates` 列表） |
 | **`ReCropper`** | 基于 `cropperjs` 的图片裁剪组件（支持圆形裁剪、右键操作菜单与长按连续微调） | `src`、`errSrc`、`circled`、`quality`、`type`、`height`、`options`、`canvasOption`、`locale`、`@readied`、`@cropper` |
+| **`RePictureUpload`** | 裁剪区 + 右侧悬浮实时预览卡片（尺寸/体积展示，与 `ReCropper` 配套） | `imgSrc`、`errSrc`、`fallbackSrc`、`circled`、`quality`、`locale`、`@cropper` |
+| **`LabelTooltip`** | 表单项或表头的「问号悬浮提示 + 标签」组合 | `label`、`description`、`placement` |
+| **`TagInput`** | 标签多值输入组件，支持回车新增、点击标签原位编辑与自动补全 | `v-model`、`tagType`、`autocomplete`、`placeholder`、`inputType`、`@change` |
+| **`SingleFileUpload`** | 单文件/单图卡片选择与弹窗预览（不耦合后端上传接口） | `v-model`、`isImageFile`、`disabled`、`accept`、`defaultFileImage`、`@change` |
 
 ## 使用示例
 

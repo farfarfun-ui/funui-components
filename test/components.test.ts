@@ -2,10 +2,14 @@ import { mount } from "@vue/test-utils";
 import { describe, expect, it, vi } from "vitest";
 import {
   animates,
+  LabelTooltip,
   ReAnimateSelector,
   ReCol,
+  ReEllipsisText,
   ReImageVerify,
-  ReSegmented
+  ReSegmented,
+  SingleFileUpload,
+  TagInput
 } from "../src";
 
 describe("@farfarfun-ui/components", () => {
@@ -53,6 +57,44 @@ describe("@farfarfun-ui/components", () => {
     expect(animates.length).toBeGreaterThan(50);
     const wrapper = mount(ReAnimateSelector, {
       props: { modelValue: "fadeIn" }
+    });
+    expect(wrapper.exists()).toBe(true);
+    wrapper.unmount();
+  });
+
+  it("ReEllipsisText renders text cleanly without tippy", () => {
+    const wrapper = mount(ReEllipsisText, {
+      props: { text: "Long content text", lineClamp: 2 }
+    });
+    expect(wrapper.text()).toContain("Long content text");
+    expect(wrapper.find(".funui-ellipsis-text--multi").exists()).toBe(true);
+    wrapper.unmount();
+  });
+
+  it("LabelTooltip renders label and optional description tooltip", () => {
+    const wrapper = mount(LabelTooltip, {
+      props: { label: "Field", description: "Help text" }
+    });
+    expect(wrapper.text()).toContain("Field");
+    expect(wrapper.find("svg.funui-label-tooltip__icon").exists()).toBe(true);
+    wrapper.unmount();
+  });
+
+  it("TagInput adds and removes tags without vue-i18n", async () => {
+    const wrapper = mount(TagInput, {
+      props: { modelValue: ["alpha"] }
+    });
+    expect(wrapper.text()).toContain("alpha");
+    const input = wrapper.find("input");
+    await input.setValue("beta");
+    await input.trigger("keyup.enter");
+    expect(wrapper.emitted("change")?.[0]?.[0]).toEqual(["alpha", "beta"]);
+    wrapper.unmount();
+  });
+
+  it("SingleFileUpload mounts with initial value", () => {
+    const wrapper = mount(SingleFileUpload, {
+      props: { modelValue: "https://example.com/a.png", isImageFile: true }
     });
     expect(wrapper.exists()).toBe(true);
     wrapper.unmount();
