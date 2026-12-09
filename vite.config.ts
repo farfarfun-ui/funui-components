@@ -8,9 +8,12 @@ export default defineConfig({
   publicDir: false,
   build: {
     lib: {
-      entry: resolve(import.meta.dirname, "src/index.ts"),
-      name: "FarfarfunUiComponents",
-      fileName: format => `index.${format}.js`,
+      entry: {
+        index: resolve(import.meta.dirname, "src/index.ts"),
+        lite: resolve(import.meta.dirname, "src/lite.ts")
+      },
+      formats: ["es"],
+      fileName: (_format, entryName) => `${entryName}.es.js`,
       cssFileName: "style"
     },
     rollupOptions: {
@@ -27,16 +30,6 @@ export default defineConfig({
         "@farfarfun-ui/directives"
       ],
       output: {
-        globals: {
-          vue: "Vue",
-          "element-plus": "ElementPlus",
-          qrcode: "QRCode",
-          cropperjs: "Cropper",
-          "vue-tippy": "VueTippy",
-          "@farfarfun-ui/utils": "FarfarfunUiUtils",
-          "@farfarfun-ui/icon": "FarfarfunUiIcon",
-          "@farfarfun-ui/directives": "FarfarfunUiDirectives"
-        },
         exports: "named"
       }
     }

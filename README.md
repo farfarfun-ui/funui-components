@@ -9,8 +9,9 @@ pnpm add @farfarfun-ui/components element-plus
 ```
 
 > 按需使用的可选 peer 依赖：
+> - 若项目未安装 `vue-tippy` / `cropperjs` / `qrcode`（例如轻量宿主或 Vite 8 / Rolldown 项目），请直接从 **`@farfarfun-ui/components/lite`** 导入零额外 peer 依赖的组件（`ReCol`、`ReSegmented`、`ReEllipsisText`、`ReImageVerify`、`ReAnimateSelector`、`LabelTooltip`、`TagInput`、`SingleFileUpload`）。
 > - 使用 `ReQrcode` 时需安装 `qrcode`
-> - 使用 `ReCropper` 时需安装 `cropperjs` 与 `vue-tippy`
+> - 使用 `ReCropper` / `RePictureUpload` 时需安装 `cropperjs` 与 `vue-tippy`
 > - 使用 `ReText` 时需安装 `vue-tippy`
 
 在入口引入组件库样式：
