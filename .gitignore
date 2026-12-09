@@ -1,0 +1,33 @@
+# Logs
+logs/
+*.log
+*.log.gz
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-error.log*
+
+# Dependencies & build outputs
+node_modules/
+.pnpm-store/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Env / local
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.local
+
+# IDE / OS / AI tools
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.claude/
+*.sw?

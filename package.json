@@ -1,0 +1,103 @@
+{
+  "name": "@farfarfun-ui/components",
+  "version": "0.1.5",
+  "private": false,
+  "type": "module",
+  "description": "Reusable Vue 3 UI components (ReSegmented, ReCol, ReText, ReQrcode, ReImageVerify, ReAnimateSelector, ReCropper) for farfarfun-ui",
+  "keywords": [
+    "farfarfun-ui",
+    "components",
+    "segmented",
+    "qrcode",
+    "cropper",
+    "vue3",
+    "element-plus",
+    "typescript"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/farfarfun-ui/funui-components.git"
+  },
+  "homepage": "https://github.com/farfarfun-ui/funui-components#readme",
+  "bugs": {
+    "url": "https://github.com/farfarfun-ui/funui-components/issues"
+  },
+  "publishConfig": {
+    "registry": "https://farfarfun-cn-hangzhou.devops.aliyuncs.com/packages/api/protocol/npm/funnpm/",
+    "access": "restricted"
+  },
+  "main": "dist/index.umd.js",
+  "module": "dist/index.es.js",
+  "types": "dist/index.d.ts",
+  "style": "dist/style.css",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.es.js",
+      "require": "./dist/index.umd.js"
+    },
+    "./style.css": "./dist/style.css",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=12"
+  },
+  "packageManager": "pnpm@12.26.0",
+  "scripts": {
+    "build": "vite build && vue-tsc -p tsconfig.build.json",
+    "typecheck": "vue-tsc --noEmit -p tsconfig.build.json",
+    "test": "vitest run -c test/vitest.config.ts",
+    "prepack": "pnpm run build"
+  },
+  "peerDependencies": {
+    "cropperjs": "^1.6.0",
+    "element-plus": "^2.0.0",
+    "qrcode": "^1.5.0",
+    "vue": "^3.4.0",
+    "vue-tippy": "^6.0.0"
+  },
+  "peerDependenciesMeta": {
+    "cropperjs": { "optional": true },
+    "qrcode": { "optional": true },
+    "vue-tippy": { "optional": true }
+  },
+  "dependencies": {
+    "@farfarfun-ui/directives": "^0.1.4",
+    "@farfarfun-ui/icon": "^0.1.4",
+    "@farfarfun-ui/utils": "^0.1.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/qrcode": "^1.5.5",
+    "@vitejs/plugin-vue": "^6.0.0",
+    "@vitejs/plugin-vue-jsx": "^5.1.0",
+    "@vue/test-utils": "^2.4.6",
+    "cropperjs": "^1.6.3",
+    "element-plus": "^2.14.0",
+    "jsdom": "^26.0.0",
+    "qrcode": "^1.5.4",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1",
+    "vitest": "^3.2.4",
+    "vue": "^3.5.13",
+    "vue-tippy": "^6.8.0",
+    "vue-tsc": "^3.2.5"
+  },
+  "funbuild": {
+    "latest-packages": [
+      "@farfarfun-ui/utils",
+      "@farfarfun-ui/directives",
+      "@farfarfun-ui/icon"
+    ]
+  }
+}
